@@ -1,1 +1,0 @@
-# The_Mobile_Galliry-
